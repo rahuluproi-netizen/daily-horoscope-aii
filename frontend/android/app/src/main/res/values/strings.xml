@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name"> Horoscope AI</string>
+    <string name="title_activity_main"> Horoscope AI</string>
+    <string name="package_name">com.horoscope.ai</string>
+    <string name="custom_url_scheme">com.horoscope.ai</string>
+</resources>
